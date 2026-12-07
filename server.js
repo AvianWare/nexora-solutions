@@ -78,7 +78,7 @@ app.use(requestLogger);
 
 function managementAnnouncement(req, res, next) {
     res.locals.announcement =
-        "Nexora is proud to announce we aligned our lunch breaks with a 5 minute margin of error.";
+        "Nexora is proud to announce we aligned our lunch breaks with a 5 minute margin of error. Impressive!";
 
     next();
 }
